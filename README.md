@@ -103,7 +103,7 @@ Pencerede <kbd>Enter</kbd> kaydeder, <kbd>Esc</kbd> kapatır. Üst şeritten tut
 |---|---|
 | `language` | Arayüz dili: `tr` ya da `en`. |
 | `hotkey` | `ctrl`, `alt`, `shift`, `win` ile bir harf, rakam, `space` ya da `f1`–`f24`. Örnek: `win+shift+s`. En az bir değiştirici gerekir. |
-| `tags` | İstediğin kadar etiket. Boş liste verirsen çipler gizlenir. |
+| `tags` | İstediğin kadar etiket. Boş liste verirsen varsayılan etiketler kullanılır. |
 | `clipboard_fresh_seconds` | Pano içeriğinin kaç saniye "taze" sayılacağı. |
 | `screenshot_default` | Ekran görüntüsü anahtarı açık mı başlasın. |
 
@@ -245,7 +245,7 @@ In the window, <kbd>Enter</kbd> saves and <kbd>Esc</kbd> closes. Drag it by the 
 |---|---|
 | `language` | Interface language: `tr` or `en`. |
 | `hotkey` | `ctrl`, `alt`, `shift`, `win` plus a letter, digit, `space` or `f1`–`f24`. E.g. `ctrl+alt+b`, `win+shift+s`, `alt+f5`. At least one modifier is required. |
-| `tags` | Any number of tags. An empty list hides the chips. |
+| `tags` | Any number of tags. An empty list falls back to the default tags. |
 | `clipboard_fresh_seconds` | How many seconds clipboard content counts as fresh (default 120). |
 | `screenshot_default` | Whether the screenshot toggle starts switched on (default `false`). |
 
