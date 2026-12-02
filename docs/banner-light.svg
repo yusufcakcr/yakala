@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="title desc">
+  <title id="title">Yakala</title>
+  <desc id="desc">Capture with one hotkey, process later with an AI agent. Tek kısayolla yakala, yapay zekâ ajanı sonra işlesin.</desc>
+  <defs>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#0f172a" fill-opacity="0.06"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.78" cy="0.5" r="0.45">
+      <stop offset="0" stop-color="#0284c7" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="round"><rect width="1280" height="320" rx="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif">
+    <rect width="1280" height="320" fill="#f6f8fb"/>
+    <rect width="1280" height="320" fill="url(#dots)"/>
+    <rect width="1280" height="320" fill="url(#glow)"/>
+    <rect x="72" y="74" width="54" height="28" rx="6" fill="#eef2f7" stroke="#d5dce6" stroke-width="1.5"/><rect x="73.5" y="97" width="51" height="3.5" rx="1.75" fill="#d5dce6"/><text x="99.0" y="92.76" font-size="14" font-weight="600" text-anchor="middle" fill="#0f172a">Ctrl</text><text x="136" y="92.76" font-size="14" text-anchor="middle" fill="#5b6576">+</text><rect x="146" y="74" width="45" height="28" rx="6" fill="#eef2f7" stroke="#d5dce6" stroke-width="1.5"/><rect x="147.5" y="97" width="42" height="3.5" rx="1.75" fill="#d5dce6"/><text x="168.5" y="92.76" font-size="14" font-weight="600" text-anchor="middle" fill="#0f172a">Alt</text><text x="201" y="92.76" font-size="14" text-anchor="middle" fill="#5b6576">+</text><rect x="211" y="74" width="27" height="28" rx="6" fill="#eef2f7" stroke="#d5dce6" stroke-width="1.5"/><rect x="212.5" y="97" width="24" height="3.5" rx="1.75" fill="#d5dce6"/><text x="224.5" y="92.76" font-size="14" font-weight="600" text-anchor="middle" fill="#0f172a">B</text>
+    <text x="68" y="196" font-size="92" font-weight="800" letter-spacing="-2" fill="#0f172a">Yakala</text>
+    <rect x="72" y="214" width="96" height="6" rx="3" fill="#0284c7"/>
+    <text x="72" y="258" font-size="23" font-weight="500" fill="#0f172a">Capture with one hotkey, process later with an AI agent.</text>
+    <text x="72" y="290" font-size="18" fill="#5b6576">Tek kısayolla yakala, yapay zekâ ajanı sonra işlesin.</text>
+    <rect x="824" y="96" width="380" height="176" rx="14" fill="#ffffff" stroke="#d5dce6" stroke-width="1.5" opacity="0.45"/><rect x="812" y="84" width="380" height="176" rx="14" fill="#ffffff" stroke="#d5dce6" stroke-width="1.5" opacity="0.75"/>
+    <rect x="800" y="72" width="380" height="176" rx="14" fill="#ffffff" stroke="#d5dce6" stroke-width="1.5"/>
+    <circle cx="826" cy="99" r="5.5" fill="#0284c7"/>
+    <rect x="842" y="92" width="78" height="14" rx="7" fill="#0f172a" opacity="0.85"/>
+    <rect x="1062" y="89" width="80" height="20" rx="4" fill="#eef2f7"/>
+    <path d="M 1154 94 l 10 10 M 1164 94 l -10 10" stroke="#5b6576" stroke-width="1.8" stroke-linecap="round"/>
+    <rect x="822" y="120" width="210" height="8" rx="4" fill="#5b6576" opacity="0.45"/>
+    <rect x="820" y="138" width="340" height="26" rx="5" fill="#f6f8fb" stroke="#d5dce6" stroke-width="1.2"/>
+    <rect x="834" y="147" width="168" height="8" rx="4" fill="#0f172a" opacity="0.55"/>
+    <rect x="820" y="172" width="340" height="30" rx="5" fill="#ffffff" stroke="#0284c7" stroke-width="1.6"/>
+    <rect x="834" y="183" width="196" height="9" rx="4.5" fill="#0f172a" opacity="0.85"/>
+    <rect x="1036" y="180" width="2" height="14" fill="#0284c7"/>
+    <rect x="820" y="214" width="40" height="18" rx="4" fill="#eef2f7"/>
+    <rect x="866" y="214" width="62" height="18" rx="4" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.2"/>
+    <rect x="934" y="214" width="54" height="18" rx="4" fill="#eef2f7"/>
+    <rect x="994" y="214" width="26" height="18" rx="4" fill="#eef2f7"/>
+    <rect x="1092" y="212" width="68" height="22" rx="5" fill="#0284c7"/>
+    <rect x="1108" y="220" width="36" height="6" rx="3" fill="#ffffff" opacity="0.8"/><path d="M 772 74 V 44 H 802 M 1178 44 H 1208 V 74 M 1208 246 V 276 H 1178 M 802 276 H 772 V 246" fill="none" stroke="#0284c7" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
